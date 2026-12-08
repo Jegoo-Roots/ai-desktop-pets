@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.sqlite*
+*.log
+*.zip
+runtime.json
+desktop-prefs.json
+.env
+node_modules/
+dist/

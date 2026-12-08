@@ -1,0 +1,1 @@
+["SessionStart","UserPromptSubmit","PreToolUse","PostToolUse","PermissionRequest","Stop","Interrupt","SubagentStart","SubagentStop","PreCompact","PostCompact","SessionEnd","PreModelRequest","PostModelRequest"]

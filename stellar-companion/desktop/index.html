@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gemini娘</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="renderer.js"></script>
+</head>
+<body>
+  <main id="stage">
+    <div id="bubble" role="status" aria-live="polite"></div>
+    <button id="character" aria-label="戳一戳"><canvas aria-hidden="true"></canvas></button>
+  </main>
+  <aside id="dock">
+    <div id="bar">
+      <button id="settings" aria-label="设置" title="设置" aria-expanded="false">⚙</button>
+      <button id="hide" aria-label="隐藏" title="隐藏">−</button>
+    </div>
+    <section id="panel" aria-label="桌面伙伴设置" hidden>
+      <div class="title"><strong id="model"></strong><button id="pin" aria-pressed="false">钉住</button></div>
+      <div class="skins" aria-label="角色皮肤">
+        <button data-skin="arena"><img src="../assets/arena/01.webp" alt="">星光猫耳</button>
+        <button data-skin="arena-v2"><img src="../assets/arena-v2/01.webp" alt="">深蓝水手服</button>
+        <button data-skin="arena-mini"><img src="../assets/arena-mini/01.webp" alt="">双星领结</button>
+        <button data-skin="crosspet"><img src="../assets/crosspet/01.webp" alt="">双子猫娘</button>
+        <button data-skin="magician"><img src="../assets/magician/01.webp" alt="">星夜魔术师</button>
+      </div>
+      <div class="title size-title">
+        <label for="size">立绘大小 <output id="size-value" for="size"></output></label>
+        <button id="auto">复位</button>
+      </div>
+      <div class="size-controls">
+        <button id="size-down" aria-label="缩小 1 像素" title="缩小 1 像素">−</button>
+        <input id="size" type="range" min="140" max="420" step="1">
+        <button id="size-up" aria-label="放大 1 像素" title="放大 1 像素">+</button>
+      </div>
+      <details id="connection">
+        <summary>连接状态</summary>
+        <dl>
+          <dt>当前聊天</dt><dd id="status-chat"></dd>
+          <dt>信号来源</dt><dd id="status-source"></dd>
+          <dt>工作状态</dt><dd id="status-work"></dd>
+          <dt>工作结果</dt><dd id="status-result"></dd>
+          <dt>最近事件</dt><dd id="status-event"></dd>
+        </dl>
+      </details>
+    </section>
+  </aside>
+</body>
+</html>
+

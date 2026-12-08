@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GPT 娘桌面伙伴</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="renderer.js"></script>
+</head>
+<body>
+  <main id="stage">
+    <div id="bubble" role="status" aria-live="polite"></div>
+    <button id="character" aria-label="戳一戳"><canvas aria-hidden="true"></canvas></button>
+  </main>
+  <aside id="dock">
+    <div id="bar">
+      <button id="settings" aria-label="设置" title="设置" aria-expanded="false">⚙</button>
+      <button id="hide" aria-label="隐藏" title="隐藏">−</button>
+    </div>
+    <section id="panel" aria-label="桌面伙伴设置" hidden>
+      <div class="title"><strong id="model"></strong><button id="pin" aria-pressed="false">钉住</button></div>
+      <div class="skins" aria-label="角色皮肤">
+        <button data-skin=""><span class="automatic">↻</span>跟随模型</button>
+        <button data-skin="sol"><img src="../assets/sol/01.webp" alt="">Sol</button>
+        <button data-skin="astra"><img src="../assets/astra/01.webp" alt="">Astra</button>
+      </div>
+      <div class="size-control">
+        <div class="title"><label for="size">立绘大小</label><output id="size-value" for="size">240 px</output><button id="auto">复位</button></div>
+        <input id="size" type="range" min="140" max="420">
+      </div>
+      <label class="window-mode"><input id="follow" type="checkbox"> 跟随 Codex 窗口</label>
+      <details class="connection">
+        <summary>连接状态</summary>
+        <dl>
+          <div><dt>当前聊天</dt><dd id="connection-chat"></dd></div>
+          <div><dt>工作状态</dt><dd id="connection-signal"></dd></div>
+        </dl>
+      </details>
+    </section>
+  </aside>
+</body>
+</html>

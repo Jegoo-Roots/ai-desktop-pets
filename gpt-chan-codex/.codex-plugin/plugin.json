@@ -1,0 +1,8 @@
+{
+  "name": "gpt-chan-codex",
+  "version": "1.0.0",
+  "description": "GPT Sol and Astra Windows desktop companion",
+  "interface": {
+    "displayName": "GPT 娘桌面伙伴"
+  }
+}
