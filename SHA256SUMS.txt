@@ -1,0 +1,2 @@
+5a0147e71b28f1be83aab6ec1ade30850282fa47cfec78699cffe5d6728bf430  ChatGPT-Chan-Windows-v1.0.0.zip
+0fdfcd5dca67ba3be6510606a28a48500b0c1887963cd830da653e5a9e167b77  Gemini-Chan-Windows-v1.0.0.zip
